@@ -157,10 +157,11 @@ a { color:inherit; }
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
 .nav-in {
-  max-width:640px;
+  width:100%;
+  max-width:480px;
   margin:0 auto;
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(3,minmax(0,1fr));
 }
 .nav a {
   position:relative;
